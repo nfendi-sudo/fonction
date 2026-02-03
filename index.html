@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body { font-family: 'Cairo', sans-serif; background: #fdfdfd; padding: 20px; color: #1e293b; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border: 2px solid #e2e8f0; }
+        h1 { text-align: center; color: #2563eb; text-decoration: underline; }
+        .section { margin-bottom: 40px; padding: 20px; border-radius: 10px; background: #f8fafc; }
+        .math-display { font-size: 1.25rem; color: #000; padding: 15px; direction: ltr; text-align: left; }
+        .highlight { color: #d63031; font-weight: bold; }
+        .ln-color { color: #059669; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>الدليل الرياضي الشامل: الدوال والنهايات الشهيرة</h1>
+
+    <div class="section">
+        <h2 class="highlight">I. الدالة الأسية \( e^x \):</h2>
+        <div class="math-display">
+            <b>1. النهايات الأساسية:</b>
+            $$\lim_{x \to +\infty} e^x = +\infty \quad , \quad \lim_{x \to -\infty} e^x = 0$$
+            <b>2. التزايد المقارن (عند \( +\infty \)):</b>
+            $$\lim_{x \to +\infty} \frac{e^x}{x^n} = +\infty \quad (n > 0)$$
+            <b>3. نهايات خاصة (عند \( -\infty \)):</b>
+            $$\lim_{x \to -\infty} x^n e^x = 0 \quad (n > 0)$$
+            <b>4. العدد المشتق:</b>
+            $$\lim_{x \to 0} \frac{e^x - 1}{x} = 1$$
+        </div>
+    </div>
+    
+
+    <div class="section">
+        <h2 class="ln-color">II. الدالة اللوغاريتمية النيبارية \( \ln(x) \):</h2>
+        <div class="math-display">
+            <b>1. النهايات الأساسية:</b>
+            $$\lim_{x \to +\infty} \ln(x) = +\infty \quad , \quad \lim_{x \to 0^+} \ln(x) = -\infty$$
+            <b>2. التزايد المقارن (عند \( +\infty \)):</b>
+            $$\lim_{x \to +\infty} \frac{\ln(x)}{x^n} = 0 \quad (n > 0)$$
+            <b>3. نهايات خاصة (عند \( 0^+ \)):</b>
+            $$\lim_{x \to 0^+} x^n \ln(x) = 0 \quad (n > 0)$$
+            <b>4. العدد المشتق:</b>
+            $$\lim_{x \to 1} \frac{\ln(x)}{x - 1} = 1 \quad , \quad \lim_{x \to 0} \frac{\ln(1+x)}{x} = 1$$
+        </div>
+    </div>
+    
+
+    <div class="section">
+        <h2 style="color: #3b82f6;">III. اللوغاريتم العشري \( \log(x) \):</h2>
+        <div class="math-display">
+            <b>1. التعريف والتحويل:</b>
+            $$\log(x) = \frac{\ln(x)}{\ln(10)}$$
+            <b>2. نهايات \( \log \):</b>
+            $$\lim_{x \to +\infty} \log(x) = +\infty \quad , \quad \lim_{x \to 0^+} \log(x) = -\infty$$
+            <b>3. خاصية القوى:</b>
+            $$\log(10^n) = n$$
+        </div>
+    </div>
+
+    <div style="background: #1e293b; color: white; padding: 20px; border-radius: 10px;">
+        <h3>💡 قاعدة ذهبية لحل حالات عدم التعيين:</h3>
+        عند \( +\infty \)، القوة المسيطرة هي الدالة التي تنمو أسرع:
+        $$ \ln(x) \ll x^n \ll e^x $$
+        بمعنى: الأسية تغلب الكثير الحدود، والكثير الحدود يغلب اللوغاريتم.
+    </div>
+</div>
+
+</body>
+</html>
